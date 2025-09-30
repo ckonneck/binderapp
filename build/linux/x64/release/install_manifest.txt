@@ -1,0 +1,13 @@
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/binderapp
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/icudtl.dat
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/lib/libflutter_linux_gtk.so
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/flutter_assets/AssetManifest.json
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/flutter_assets/AssetManifest.bin
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/flutter_assets/NOTICES.Z
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/flutter_assets/FontManifest.json
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/flutter_assets/version.json
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/pengu/Desktop/binderapp/binderapp/build/linux/x64/release/bundle/lib/libapp.so
